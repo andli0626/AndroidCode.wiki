@@ -1,0 +1,15 @@
+     <TextView
+                android:layout_width="fill_parent"
+                android:layout_height="match_parent"
+                android:layout_marginBottom="5dp"
+                android:layout_marginLeft="22sp"
+                android:layout_marginRight="22sp"
+                android:ellipsize="marquee"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:marqueeRepeatLimit="marquee_forever"
+                android:scrollHorizontally="true"
+                android:singleLine="true"
+                android:text="青海省人民政府行政服务和公共资源交易中心                      青海省人民政府行政服务和公共资源交易中心                      青海省人民政府行政服务和公共资源交易中心"
+                android:textColor="@android:color/white"
+                android:textSize="18sp" />
