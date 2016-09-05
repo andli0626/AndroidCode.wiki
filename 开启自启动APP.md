@@ -14,7 +14,7 @@
     
 ---
 
-<receiver android:name="com.epoint.multimedia.service.BootBroadcastReceiver" >
+    <receiver android:name="com.epoint.multimedia.service.BootBroadcastReceiver" >
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
 
