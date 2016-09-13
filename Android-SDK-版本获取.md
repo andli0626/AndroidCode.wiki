@@ -14,7 +14,8 @@
 
 #### SDK版本
 
-API等级1：    Android 1.0
+
+    API等级1：    Android 1.0
     API等级2：    Android 1.1 Petit Four
     API等级3：    Android 1.5 Cupc    Ake
     API等级4：    Android 1.6 Donut
